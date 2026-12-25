@@ -14,3 +14,7 @@ Synchronous FIFO (16-bit wide, depth 8) verified with a class-based SystemVerilo
 ```
 vsim -do run.do
 ```
+
+
+## Documentation
+- [`docs/FIFO_Verification_Project_Overview.pdf`](docs/FIFO_Verification_Project_Overview.pdf) – project overview: specification, block diagram and file guide
